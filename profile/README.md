@@ -15,4 +15,5 @@ The agentic automation platform: AI agents that act across your apps, databases,
 SOC 2 Type II compliant, with HIPAA and GDPR controls.
 
 **Website:** https://ezintegrations.ai
+
 **Book a call:** see eZintegrations on your own systems: [Book a Demo](https://ezintegrations.ai/book-a-demo?utm_source=github)
