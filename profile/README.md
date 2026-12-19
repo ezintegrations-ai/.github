@@ -1,5 +1,3 @@
-# .github
-Organization profile for eZintegrations: AI agents, integrations and data pipelines on one governed platform.
 # eZintegrations
 
 The agentic automation platform: AI agents that act across your apps, databases, documents and data, with approvals on every change.
