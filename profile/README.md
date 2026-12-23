@@ -7,13 +7,13 @@ The agentic automation platform: AI agents that act across your apps, databases,
 - **Let AI act safely.** Every action is set to Allow, Needs approval or Block.
 - **Turn any API into an AI tool.** MCP Studio imports Postman and OpenAPI collections and MCP servers as governed tools.
 - **Governed SQL for AI.** Database Studio connects Oracle, SQL Server, PostgreSQL, MySQL, MariaDB and Teradata through saved statements.
-- **Build pipelines by describing them.** The Co-pilot builds, tests and schedules them; the Pipeline Studio shows them running live.
+- **Build pipelines by describing them.** eZ Assistant builds, tests and schedules them; the Pipeline Studio shows them running live.
 - **EDI and files in the same pipelines.** X12, EDIFACT, PDF, Zip, Excel and CSV.
 - **Publish to any AI client.** Every agent has its own MCP URL for Claude, ChatGPT and other clients.
 - **Bring your own model,** including private and on-premises models.
 
 SOC 2 Type II compliant, with HIPAA and GDPR controls.
 
-**Website:** https://ezintegrations.ai
+**Website:** [ezintegrations.ai](https://ezintegrations.ai)
 
-**Book a call:** see eZintegrations on your own systems: [Book a Demo](https://ezintegrations.ai/book-a-demo?utm_source=github)
+**[Book a demo](https://ezintegrations.ai/book-a-demo?utm_source=github)** · [Sign up](https://ezintegrations.ai/signup/?utm_source=github)
